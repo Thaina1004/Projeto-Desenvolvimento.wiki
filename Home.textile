@@ -1,3 +1,13 @@
+ENGENHARIA DE PRODUTO DO SOFTWARE ECOR (ECOLOGIA E RECICLAGEM)
+
+|Autores: |Bianca Alves Barroso|
+|        |Larissa Navarro|
+|        | Thaina dos Santos Reis|
+
+|Data de emissão:|Revisor:    |Data de revisão: |
+|10/09/19| | | 
+
+Versão 01.00
 
 CONTROLE DE VERSÃO
 
