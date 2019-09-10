@@ -1,6 +1,0 @@
-|Versão| Data|	Razões para alteração|	Responsável|
-|1.00  |     |	Versão Inicial       |        	   |
-|      |     |                       |             |
-|      |     |                       |             |
-|      |     |                       |             |
-
