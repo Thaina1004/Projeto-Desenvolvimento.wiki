@@ -1,0 +1,1 @@
+Arquitetura inicial para o desenvolvimento do software.
