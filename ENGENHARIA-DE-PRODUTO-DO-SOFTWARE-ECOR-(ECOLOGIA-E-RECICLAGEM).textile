@@ -3,8 +3,7 @@
 |        |Larissa Navarro|
 |        | Thaina dos Santos Reis|
 
-|Data de emissão: 10/09/19|
-|Revisor: |
-|Data de revisão: |
+|Data de emissão:|Revisor:    |Data de revisão: |
+|10/09/19| | | 
 
 Versão 01.00
