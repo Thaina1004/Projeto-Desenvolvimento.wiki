@@ -1,1 +1,0 @@
-![](https://github.com/Thaina1004/Projeto-Desenvolvimento/blob/master/DC_Projeto.jpg?raw=true)
